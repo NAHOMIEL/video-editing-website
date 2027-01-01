@@ -55,14 +55,6 @@ section{padding:110px 0}
 .ab{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
 .ab p{color:var(--mu);font-size:18px;margin-bottom:20px}
 .ab p strong{color:var(--tx);font-weight:500}
-.sk{display:grid;gap:22px}
-.sk div{display:flex;justify-content:space-between;font-size:15px;margin-bottom:8px}
-.sk span{color:var(--mu)}
-.tk{height:3px;background:var(--line);border-radius:3px;overflow:hidden}
-.tk i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
-.on .tk i{width:var(--w)}
-.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
-.tools span{border:1px solid var(--line);padding:6px 16px;border-radius:99px;font-size:13px;color:var(--mu)}
 #contact{text-align:center;border-top:1px solid var(--line);background:radial-gradient(60% 80% at 50% 100%,rgba(255,90,54,.12),transparent)}
 #contact h2{font-size:clamp(44px,8vw,110px);margin:10px 0 30px}
 #contact h2 em{color:var(--ac)}
@@ -86,5 +78,37 @@ footer{padding:28px 0;color:var(--mu);font-size:13px;text-align:center;border-to
 .sh{flex-direction:column;align-items:center;text-align:center}
 .meta{text-align:center}
 .ab{max-width:720px}
-.sk{text-align:left}
+/* larger, elegant type */
+body{font-size:18px}
+h1{font-size:clamp(60px,13vw,168px);line-height:.95}
+h1 em{display:inline-block;padding-right:.04em}
+.eyebrow{font-size:14px}
+.lead{font-size:clamp(19px,2.2vw,24px);line-height:1.6;max-width:720px;margin-top:34px;margin-bottom:44px}
+.btn{font-size:17px;padding:16px 32px}
+nav ul{font-size:16px}
+.logo{font-size:28px}
+.num{font-size:14px}
+.sh h2,.ab h2{font-size:clamp(48px,7vw,92px)!important}
+.sh p{font-size:20px;max-width:520px}
+.ab{max-width:920px}
+.ab p{font-size:clamp(18px,2vw,22px)}
+.meta span{font-size:15px}
+/* tool pills */
+.tools{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:38px}
+.tools span{border:1px solid var(--line);padding:10px 22px;border-radius:99px;font-size:16px;color:var(--mu);transition:.3s}
+.tools span:hover{color:#140603;background:var(--ac);border-color:var(--ac);transform:translateY(-3px)}
+/* skill cards */
+.sk{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.sc{grid-column:span 2;position:relative;padding:30px 22px 26px;border:1px solid var(--line);border-radius:20px;background:var(--bg2);text-align:center;transition:.35s}
+.sc:nth-child(n+4){grid-column:span 3}
+.sc:hover{transform:translateY(-8px);border-color:var(--ac);background:radial-gradient(120% 90% at 50% 0,rgba(255,90,54,.18),transparent 70%),var(--bg2);box-shadow:0 30px 60px -28px var(--ac)}
+.pc{font:400 clamp(56px,7vw,84px)/1 "Instrument Serif",serif;transition:.35s}
+.pc i{font-size:.45em;color:var(--ac);margin-left:4px}
+.sc:hover .pc{color:var(--ac2);transform:scale(1.06)}
+.sc span{display:block;color:var(--mu);font-size:16px;margin:10px 0 20px}
+.sc:hover span{color:var(--tx)}
+.tk{height:4px;background:var(--line);border-radius:4px;overflow:hidden}
+.tk i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.on .tk i{width:var(--w)}
+@media(max-width:700px){.sc,.sc:nth-child(n+4){grid-column:span 3}.sc:last-child{grid-column:1/-1}body{font-size:17px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
